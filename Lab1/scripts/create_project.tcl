@@ -30,7 +30,7 @@
 # Configuration
 # --------------------------------------------------------------------------
 set project_name  "axi_master_sim"
-set part          "xc7a35tcpg236-1"   ;# Artix-7 (Basys3 / Arty A7-35)
+set part          "xczu3eg-sfvc784-2-e"   ;# AUP-ZU3
 
 set script_dir  [file dirname [file normalize [info script]]]
 set repo_dir    [file normalize "$script_dir/.."]
