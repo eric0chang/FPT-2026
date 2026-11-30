@@ -63,7 +63,7 @@ This document will guide user how to link remote server and setup LLM and Vivado
     			}
     		]
   ```
-  <img width="1172" height="618" alt="image" src="https://github.com/user-attachments/assets/4950e554-ec0a-4566-9bc2-34c81673bda8" />
+<img width="1179" height="657" alt="image" src="https://github.com/user-attachments/assets/fc873ace-27db-465b-8f3f-33af81c23cfe" />
 <br>
 
 
