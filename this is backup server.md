@@ -48,7 +48,7 @@ This document will guide user how to link remote server and setup LLM and Vivado
   <img width="404" height="98" alt="image" src="https://github.com/user-attachments/assets/e38b063d-9d98-4f19-95ca-2da5169377d1" /> <br>
 
 
-- Edit .json file. Copy "models" and paste to .json file. And then press "Ctrl+C" to save
+- Edit .json file. Copy "models" and paste to .json file. And then press "Ctrl+S" to save
   ```
     "models": [
 			{
