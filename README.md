@@ -48,14 +48,9 @@ This document will guide user how to link remote server and setup LLM and Vivado
   <img width="404" height="98" alt="image" src="https://github.com/user-attachments/assets/e38b063d-9d98-4f19-95ca-2da5169377d1" /> <br>
 
 
-- Edit .json file and save
+- Edit .json file. Copy "models" and paste to .json file. And then press "Ctrl+S" to save.
   ```
-    [
-    	{
-    		"name": "Custom Endpoint",
-    		"vendor": "customendpoint",
-    		"apiKey": "${input:chat.lm.secret.41f2ad22}",
-    		"apiType": "chat-completions",
+
     		"models": [
     			{
     				"id": "claude-haiku",
@@ -67,10 +62,9 @@ This document will guide user how to link remote server and setup LLM and Vivado
     				"maxOutputTokens": 16000
     			}
     		]
-    	}
-    ]
   ```
-  <img width="1287" height="397" alt="image" src="https://github.com/user-attachments/assets/63587d3b-5271-41e5-8de9-52e3da0142d1" /><br>
+  <img width="1172" height="618" alt="image" src="https://github.com/user-attachments/assets/4950e554-ec0a-4566-9bc2-34c81673bda8" />
+<br>
 
 
 <br>
