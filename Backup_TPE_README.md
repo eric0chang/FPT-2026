@@ -13,7 +13,8 @@ This document will guide user how to link remote server and setup LLM and Vivado
 
 - Open Folder as wrokspace and input password again
   <img width="2284" height="1088" alt="image" src="https://github.com/user-attachments/assets/7bb68641-c70f-4a12-b606-5925c03487e7" />
-  select Lab1 folder: /home/ross-user1/workspace/Lab1
+  Select Lab1 folder: /home/ross-user1/workspace/Lab1 <br>
+  And type password `123456` again <br>
   <img width="2316" height="570" alt="image" src="https://github.com/user-attachments/assets/03f6eb23-82ed-42c9-bc96-4ac984582e9d" />
 
 
@@ -23,12 +24,12 @@ This document will guide user how to link remote server and setup LLM and Vivado
 ## Setup LLM
 - Open Chat box
   <img width="2562" height="1377" alt="image" src="https://github.com/user-attachments/assets/303c2b72-c481-4817-9961-0e87c87b63bc" />
-- Select **Local** in CHAT box
+- Select **Local** in Chat box
   <img width="2556" height="1390" alt="image" src="https://github.com/user-attachments/assets/705c298d-0c48-4590-8f28-1aeb487e47f8" />
 
 
 
-- Select **Manage Models...** or **Add Models...** in CHAT box
+- Select **Manage Models...** or **Add Models...** in Chat box
   <img width="2560" height="1394" alt="image" src="https://github.com/user-attachments/assets/2dc56c7d-02da-4ba8-ab9b-bb951898afdf" />
 
 
@@ -40,8 +41,11 @@ This document will guide user how to link remote server and setup LLM and Vivado
 
 
 - Keep **Group Namd** or type any you like and input **API Key** <br>
-  - API Key: `sk-86789d4017a98f36a51de871ee45b0e7495c193af2962061` <br>
-  <img width="404" height="76" alt="image" src="https://github.com/user-attachments/assets/522278a9-131e-44d6-b868-b1b2cd247052" /> <br>
+  - API Key:
+    ```
+    sk-86789d4017a98f36a51de871ee45b0e7495c193af2962061
+    ```
+  -  <img width="404" height="76" alt="image" src="https://github.com/user-attachments/assets/522278a9-131e-44d6-b868-b1b2cd247052" /> <br>
   <img width="404" height="74" alt="image" src="https://github.com/user-attachments/assets/26bfe271-c28b-4044-8a40-1d6e449cf4c3" /> <br>
 
   - and select **Chat Completions Chat Completions API** <br>
