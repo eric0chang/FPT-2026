@@ -50,21 +50,19 @@ This document will guide user how to link remote server and setup LLM and Vivado
 
 - Edit .json file. Copy "models" and paste to .json file. And then press "Ctrl+S" to save.
   ```
-
-    		"models": [
-    			{
-    				"id": "claude-haiku",
-    				"name": "Claude Haiku 5.5 (LiteLLM)",
-    				"url": "http://192.168.1.26:4000/v1/chat/completions",
-    				"toolCalling": true,
-    				"vision": true,
-    				"maxInputTokens": 253952,
-    				"maxOutputTokens": 16000
-    			}
-    		]
+    "models": [
+			{
+				"id": "anthropic/claude-haiku-5-5",
+				"name": "Claude Haiku 5.5 (LiteLLM)",
+				"url": "http://127.0.0.1:4000/v1/chat/completions",
+				"toolCalling": true,
+				"vision": true,
+				"maxInputTokens": 872000,
+				"maxOutputTokens": 128000
+			}
+		]
   ```
-<img width="1179" height="657" alt="image" src="https://github.com/user-attachments/assets/fc873ace-27db-465b-8f3f-33af81c23cfe" />
-<br>
+<img width="1110" height="654" alt="image" src="https://github.com/user-attachments/assets/487453d0-b4d5-46a1-9fd3-71858195390f" /><br>
 
 
 <br>
